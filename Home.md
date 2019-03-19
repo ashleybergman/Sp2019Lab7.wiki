@@ -8,7 +8,11 @@ The only materials used were the robot and its' parts, the arduino application, 
 
 # Assembly Procedure
 
+There was no assembly required in this lab.
+
 # Test Equipment
+
+The only Test Equipment used was the U-Shaped line of black tape on the ground.
 
 # Test Procedure
 
