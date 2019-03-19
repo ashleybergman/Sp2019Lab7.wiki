@@ -24,7 +24,11 @@ The only Test Equipment used was the U-Shaped line of black tape on the ground.
 
 # Test Procedure
 
+I.	Using the data gathered in your previous sensors lab using the line sensor, write a program that will allow the Redbot to follow a black line.
+II.	Write code to detect the end of the line.
+III.	Write code to make the Redbot travel to the end of the line turn around and return to its starting location.
 
+The only other test procedure is to make sure that the code is accurate and adjustable.
 
 # Results
 
