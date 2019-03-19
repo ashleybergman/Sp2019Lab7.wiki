@@ -27,6 +27,10 @@ The only Test Equipment used was the U-Shaped line of black tape on the ground.
 I.	Using the data gathered in your previous sensors lab using the line sensor, write a program that will allow the Redbot to follow a black line.
 II.	Write code to detect the end of the line.
 
+![move it move it 2](https://user-images.githubusercontent.com/46691767/54573150-81666d00-49c1-11e9-936d-7c9ead2b38c7.jpg)
+
+![moveit moveit 3](https://user-images.githubusercontent.com/46691767/54573168-8d522f00-49c1-11e9-90bd-d2709780c852.jpg)
+
 III.	Write code to make the Redbot travel to the end of the line turn around and return to its starting location.
 
 The only other test procedure is to make sure that the code is accurate and adjustable.
