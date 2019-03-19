@@ -18,4 +18,6 @@ The only Test Equipment used was the U-Shaped line of black tape on the ground.
 
 # Results
 
+Our robot followed the line fairly well. We had about 30 trial runs before we had an almost successful one. If we had more time we could have perfected our code as well as tinkered with the robot sensors itself and make things better. Our best run had the robot follow the U all the way around once, turned, and followed the first half of the U until it didn't follow the tape.
+
 # Discussion
