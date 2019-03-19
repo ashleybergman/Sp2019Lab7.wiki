@@ -4,6 +4,8 @@ The purpose of this lab is to learn and apply line following. We are only using 
 
 # Materials
 
+The only materials used were the robot and its' parts, the arduino application, as well as the tape for the robot to follow.
+
 # Assembly Procedure
 
 # Test Equipment
