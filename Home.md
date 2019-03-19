@@ -4,11 +4,11 @@ The purpose of this lab is to learn and apply line following. We are only using 
 
 # Materials
 
-The only materials used were the robot and its' parts, the arduino application, as well as the tape for the robot to follow.
+The only materials used were the robot and its' parts, the Arduino application, as well as the tape for the robot to follow.
 
 # Assembly Procedure
 
-There was no physical assembly required in this lab; other than the robot being built previously. We did have to build a code on arduino.
+There was no physical assembly required in this lab; other than the robot being built previously. We did have to build a code on Arduino.
 
  - Objective: Use the light sensors to follow the line and turn around.
 
@@ -40,3 +40,5 @@ The only other test procedure is to make sure that the code is accurate and adju
 Our robot followed the line fairly well. We had about 30 trial runs before we had an almost successful one. If we had more time we could have perfected our code as well as tinkered with the robot sensors itself and make things better. Our best run had the robot follow the U all the way around once, turned, and followed the first half of the U until it didn't follow the tape.
 
 # Discussion
+
+We had some difficulties while coding our robot and could not get the robot to follow the U-shaped black tape consistently. Our main issue was that our values the sensors were reading were very spotty and it was hard to tell a major difference between the dark tape and the white tile values. I think it would be helpful to have 3 sensors instead of just 2, and also if the sensors were closer to the ground.
