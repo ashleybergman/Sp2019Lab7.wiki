@@ -8,13 +8,23 @@ The only materials used were the robot and its' parts, the arduino application, 
 
 # Assembly Procedure
 
-There was no assembly required in this lab.
+There was no physical assembly required in this lab; other than the robot being built previously. We did have to build a code on arduino.
+
+ - Objective: Use the light sensors to follow the line and turn around.
+
+Task:
+ - Write a control algorithm to make the Redbot follow the line.
+ - Detect the end of the line.
+ - Turn around and return to the starting location following the line.
+
 
 # Test Equipment
 
 The only Test Equipment used was the U-Shaped line of black tape on the ground.
 
 # Test Procedure
+
+
 
 # Results
 
